@@ -1,0 +1,6 @@
+C:\Users\jimmy\source\repos\Mathcal\bin\Debug\Mathcal.dll
+C:\Users\jimmy\source\repos\Mathcal\bin\Debug\Mathcal.pdb
+C:\Users\jimmy\source\repos\Mathcal\obj\Debug\Mathcal.csproj.AssemblyReference.cache
+C:\Users\jimmy\source\repos\Mathcal\obj\Debug\Mathcal.csproj.CoreCompileInputs.cache
+C:\Users\jimmy\source\repos\Mathcal\obj\Debug\Mathcal.dll
+C:\Users\jimmy\source\repos\Mathcal\obj\Debug\Mathcal.pdb
