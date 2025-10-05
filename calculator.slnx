@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Mathcal/Mathcal.csproj" Id="03cfdd43-8e19-4c74-a623-dfe8a7b4f9b5" />
+  <Project Path="../UnitTestProject1/UnitTestProject1.csproj" Id="fbe47bff-f89a-40ad-ac19-62061074fdbc" />
+  <Project Path="calculator.csproj" Id="79e95cd2-4dfd-4fe3-ac60-bba1e82bb81e" />
+</Solution>
